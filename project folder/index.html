@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="phone-frame" id="main">
+
+        <!-- 🏠 HOME SCREEN (hidden by default) -->
+        <div class="home-screen" id="homescreen" style="display:none;"></div>
+          <div class="status-bar">
+            <span style="margin-left: 15px;">📶 Safaricom</span>
+            <span style="margin-left: 75px;" style="margin-right: 75px;" id="time">12:00</span>
+            <span style="margin-left: 1px ;">🔋100%</span>
+          </div>
+    <div class="container">
+      <h3>Welcome to Safaricom kids </h3>  
+      <p>Please select age</p>
+      <input type="number" id="age" placeholder="Enter your age" min="5" max="17" />
+      <select id="age">
+        <option value="">select age</option>
+        <option value="kids">5-12 </option>
+        <option value="teen">13-17</option>
+      </select><br>
+      <select  id="gender">
+        <option value="">select gender</option>
+        <option value="Girl">Girl</option>
+        <option value="Boy">Boy</option>
+        <option value="Other">Other</option>
+      </select><br>
+      <button id="startBtn">Start Now</button>
+    </div>
+
+    <div class="modules" id="modules">
+      <h2 class="features">Explore our features</h2>
+      <button id="Lexy Ai"> class="module">🧠Lexy AI Assistant</button>
+      <div class="module">📱SIM Toolkit</div>
+      <div class="module">💰wallet & spending</div>
+      <div class="module">🛡️Parental control panel</div>
+      <div class="module">🎓Learning & XP Zone</div>
+      <div class="module">💬Social zone </div>
+    </div>
+        </div>
+    
+      </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+
+  }
+
+.phone-frame {
+    width: 310px;
+    height: 640px;
+    background: #111;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgb(255, 183, 0);
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+  }
+h1{
+    text-align: center;
+}

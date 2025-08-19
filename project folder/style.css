@@ -1,0 +1,68 @@
+body {
+        margin: 0;
+        background: #000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: 'Segoe UI', sans-serif;
+
+      }
+      
+      /* 📱 Phone Frame */
+.phone-frame {
+        width: 310px;
+        height: 640px;
+        background: #111;
+        border-radius: 40px;
+        overflow: hidden;
+        box-shadow: 0 0 20px rgb(255, 183, 0);
+        display: flex;
+        flex-direction: column;
+        color: #fff;
+      }
+.container{
+    padding: 20px;
+}
+h3{
+    font-size: 2rem;
+    margin-top: 20px;
+}
+select,button{
+    padding: 12px;
+    margin-top: 15px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    width: 80%;
+    max-width: 300px;
+}
+button{
+    background: #b6791e;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    
+}
+
+.modules{
+    margin-top: 20px;
+}
+.module{
+    margin: 10px 0;
+    padding: 15px;
+    background: rgba(230, 228, 228, 0.9);
+    color: #000;
+    border-radius: 10px;
+    margin-top: 00px;
+
+    
+}
+.modules.hover{
+    background:#128be1;
+}
+.features{
+    margin-top: 200px;
+}
+.status-bar{
+    padding-right: 15px;
+}
